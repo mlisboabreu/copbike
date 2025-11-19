@@ -1,6 +1,6 @@
 # 🚴 COPBike - Mobilidade Sustentável para a COP30
 
-## 📝 Resumo do Projeto
+## 📝 Resumo do Projeto 
 
 O **COPBike** é um aplicativo móvel desenvolvido para incentivar o uso de bicicletas como transporte sustentável na região de Belém, Pará, no contexto da conferência COP30. A plataforma utiliza a gamificação para transformar o ato de pedalar em uma atividade interativa, social e com impacto ambiental mensurável.
 
